@@ -1,144 +1,88 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="180"/>
 
-  <h1>Hey, I'm Aldo Lim 👋</h1>
+# Aldo Lim Saputra
 
-  <p>
-    <em>Computer Science Cyber Security Student @ APU · CTF Player · Reverse Engineering · OSINT · Mobile Apps</em>
-  </p>
+**Cyber Security student @ Asia Pacific University · CTF player (rev · forensics · OSINT) · builds security tooling and AI agents**
 
-  <p>
-    <a href="mailto:aldolimsaputra@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-Aldo-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-    <a href="https://github.com/0xAldoLim">
-      <img src="https://img.shields.io/badge/GitHub-0xAldoLim-181717?style=for-the-badge&logo=github&logoColor=white"/>
-    </a>
-    <a href="https://www.linkedin.com/in/aldo-lim/">
-      <img src="https://img.shields.io/badge/LinkedIn-Aldo%20Lim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-  </p>
+<a href="https://aldo-portfolio-psi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aldo--portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aldo-lim/"><img src="https://img.shields.io/badge/LinkedIn-Aldo%20Lim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:aldolimsaputra@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
 </div>
 
----
+I compete in CTFs, study how systems fail, and turn what I learn into tools. Based in Kuala Lumpur, Malaysia.
 
-## 🚀 About Me
-
-<img alt="Coding GIF" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="360" align="right"/>
-
-- 🎓 I am currently pursuing **Computer Science with a specialization in Cyber Security** at **Asia Pacific University**.
-- 🧠 I am interested in **penetration testing, reverse engineering, cloud security, threat intelligence, and incident response**.
-- 🚩 I actively participate in **CTFs**, especially challenges involving **reverse engineering, forensics, OSINT, and DFIR**.
-- 🛠️ I enjoy building ctf tools, writing CTF writeups, and experimenting with tools that make technical learning less painful than it already is.
-- 🤝 Open to **cybersecurity internships, CTF collaborations, research projects, and security-focused software development opportunities**.
-
-<br clear="right"/>
+**Open to cybersecurity internships**: SOC, threat intelligence, reverse engineering, incident response and security engineering.
 
 ---
 
-## 🧩 Current Focus
+## Experience
 
-```txt
-> Reverse Engineering
-> Web Security
-> Cloud Security
-> Threat Intelligence
-> Secure Software Development
-> CTF Writeups and Labs
-```
+| Role | Organisation | Dates |
+| --- | --- | --- |
+| IT and Network Engineer Intern | PT Bayan Resources Tbk | Aug 2026 to Dec 2026 |
+| Mobile Apps Developer, project-based intern | Bank Mandiri x Rakamin Academy | Jun 2026 to Jul 2026 |
+| SOC Analyst Trainee | SOC Elite Programme, APU x Techforte | Apr 2026 to Jun 2026 |
 
----
-
-## 🛠️ Tech Stack & Tools
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <b>Languages</b><br><br>
-      <img src="https://img.shields.io/badge/Python-05122A?style=flat&logo=python"/>&nbsp;
-      <img src="https://img.shields.io/badge/C-05122A?style=flat&logo=c"/>&nbsp;
-      <img src="https://img.shields.io/badge/C++-05122A?style=flat&logo=c%2B%2B"/>&nbsp;
-      <img src="https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk"/>&nbsp;
-      <img src="https://img.shields.io/badge/Bash-05122A?style=flat&logo=gnu-bash"/>&nbsp;
-      <img src="https://img.shields.io/badge/SQL-05122A?style=flat&logo=mysql"/>&nbsp;
-      <img src="https://img.shields.io/badge/Kotlin-05122A?style=flat&logo=kotlin"/>
-    </td>
-    <td valign="top" width="33%">
-      <b>Cybersecurity</b><br><br>
-      <img src="https://img.shields.io/badge/Kali%20Linux-05122A?style=flat&logo=kalilinux"/>&nbsp;
-      <img src="https://img.shields.io/badge/Burp%20Suite-05122A?style=flat&logo=burpsuite"/>&nbsp;
-      <img src="https://img.shields.io/badge/Wireshark-05122A?style=flat&logo=wireshark"/>&nbsp;
-      <img src="https://img.shields.io/badge/Ghidra-05122A?style=flat"/>&nbsp;
-      <img src="https://img.shields.io/badge/Metasploit-05122A?style=flat"/>&nbsp;
-      <img src="https://img.shields.io/badge/Nmap-05122A?style=flat"/>&nbsp;
-      <img src="https://img.shields.io/badge/OSINT-05122A?style=flat"/>
-    </td>
-    <td valign="top" width="33%">
-      <b>Development & Infrastructure</b><br><br>
-      <img src="https://img.shields.io/badge/Linux-05122A?style=flat&logo=linux"/>&nbsp;
-      <img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git"/>&nbsp;
-      <img src="https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github"/>&nbsp;
-      <img src="https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker"/>&nbsp;
-      <img src="https://img.shields.io/badge/AWS-05122A?style=flat&logo=amazon-aws"/>&nbsp;
-      <img src="https://img.shields.io/badge/Firebase-05122A?style=flat&logo=firebase"/>&nbsp;
-      <img src="https://img.shields.io/badge/Android%20Studio-05122A?style=flat&logo=androidstudio"/>
-    </td>
-  </tr>
-</table>
+Certifications: Red Hat System Administration I and II, CCNA Introduction to Networks, CCNA Switching, Routing and Wireless Essentials.
 
 ---
 
-## 🚩 CTF & Security Interests
+## CTF highlights
 
-- Reverse engineering binaries and understanding program behavior
-- Web exploitation and vulnerability analysis
-- Digital forensics and packet analysis
-- OSINT investigations and intelligence gathering
-- Attack and defense CTF strategy
-- Writing practical security notes and reproducible solve paths
+| Year | Event | Result |
+| --- | --- | --- |
+| 2026 | APU Internal CTF, team Ais Cendol | **MVP** (awarded OffSec CyberCore training) and **4th place** |
+| 2026 | HackNyx CTF, German-Malaysian Institute | **2nd place** |
+| 2026 | Hack@10 International CTF, Universiti Tenaga Nasional | **3rd place** |
+| 2026 | International Battle of Hackers, Jeopardy | **5th place** |
+| 2026 | UM Cybersecurity Summit Attack and Defend Finals | **6th place**, finalist |
+| 2025 | BingoCTF | **6th place** |
+| 2025 | International Game of Hackers, UniKL MIIT | **Top 16**, finalist |
 
----
-
-
-## 📚 Learning Roadmap
-
-```txt
-[+] Binary Exploitation Fundamentals
-[+] Reverse Engineering with Ghidra and IDA
-[+] Web Vulnerability Testing
-[+] Cloud Security Basics
-[+] Incident Response and Threat Intelligence
-[+] Secure Coding for Real-World Applications
-```
+Full archive: [CTF results](https://aldo-portfolio-psi.vercel.app/ctf) and [writeups](https://aldo-portfolio-psi.vercel.app/writeups)
 
 ---
 
-### 📊 &nbsp;GitHub Analytics
+## Featured projects
 
-<p align="center">
-  <a href="https://github.com/0xAldoLim">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=0xAldoLim&show_icons=true&theme=onedark"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=0xAldoLim&layout=compact&langs_count=8&theme=onedark"/>
-  </a>
-</p>
+### Security and CTF tooling
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**prestige**](https://github.com/0xAldoLim/prestige) | Autonomous CTF investigation agent: persistent evidence, offline challenge analysis, FAST/EXPERT escalation, sandboxed tools and flag verification. | Python · MCP · OpenCode |
+| [**skills**](https://github.com/0xAldoLim/skills) | CTF solving workflows packaged as Agent Skills (`SKILL.md`) for Claude Code, Codex CLI and OpenCode, one per category from pwn to OSINT. | Markdown · Python |
+| [**Bingoo**](https://github.com/0xAldoLim/Bingoo-CTF-Discord-Bot) | Discord bot that runs CTF events: CTFtime schedules, reminders, team rankings, stats and CSV exports. | Python · discord.py · SQLite |
+| [**HackEd CTF Platform**](https://github.com/0xAldoLim/HackED-CTF-Platform) | University cybersecurity learning platform with training modules, challenges, teams and a scoreboard. I built the CTF module. | ASP.NET · C# · SQL Server |
+| [**osint-blob**](https://github.com/0xAldoLim/osint-blob) | CLI that decodes mystery strings and identifies plausible website IDs and URL patterns for OSINT challenges. | Python |
+
+### Other builds
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**bybitflow**](https://github.com/0xAldoLim/bybitflow) | Crypto perpetual futures research and monitoring: order-flow analysis across Binance, Bybit and OKX, setup alerts to Discord, optional ML research. | Python · Docker |
+| [**pion**](https://github.com/0xAldoLim/pion) | Browser chess trainer with Stockfish analysis, bots, lessons, opening practice, puzzles and offline play. | TypeScript · React · PWA |
+| [**ponke**](https://github.com/0xAldoLim/ponke) | Self-hosted Telegram assistant for reminders, Google Calendar, receipt-based expense tracking and budgeting. | FastAPI · PostgreSQL · Gemini |
+| [**HomeLimiter**](https://github.com/0xAldoLim/HomeLimiter) | Home network bandwidth manager and parental controls with device discovery and access schedules. | Python · Linux networking |
+
+More in the [project archive](https://aldo-portfolio-psi.vercel.app/projects).
+
 ---
 
-## 🤝 Connect with Me
+## Toolbox
+
+- **Security:** Ghidra · IDA · Burp Suite · Wireshark · Nmap · Metasploit · Kali Linux
+- **Languages:** Python · C/C++ · TypeScript · Kotlin · Java · C# · SQL · Bash
+- **Platforms:** Linux · Docker · AWS · Firebase · Android
+
+---
+
+## Currently
+
+- Going deeper into binary exploitation and reverse engineering
+- Building agent tooling for CTF investigation ([prestige](https://github.com/0xAldoLim/prestige), [skills](https://github.com/0xAldoLim/skills))
+- Writing up solves at [aldo-portfolio/writeups](https://aldo-portfolio-psi.vercel.app/writeups)
 
 <div align="center">
-  <a href="mailto:aldolimsaputra@gmail.com">
-    <img src="https://img.shields.io/badge/Email-aldolimsaputra%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aldo-lim/">
-    <img src="https://img.shields.io/badge/LinkedIn-Aldo%20Lim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/0xAldoLim">
-    <img src="https://img.shields.io/badge/GitHub-0xAldoLim-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</div>
-
----
-
-<div align="center">
-  <p><em>Building, breaking, learning, documenting, then pretending it was all planned from the beginning.</em></p>
+<sub><em>Building, breaking, learning, documenting, then pretending it was all planned from the beginning.</em></sub>
 </div>

@@ -55,6 +55,9 @@ Full archive: [CTF results](https://aldo-portfolio-psi.vercel.app/ctf) and [writ
 | [**Bingoo**](https://github.com/0xAldoLim/Bingoo-CTF-Discord-Bot) | Discord bot that runs CTF events: CTFtime schedules, reminders, team rankings, stats and CSV exports. | Python · discord.py · SQLite |
 | [**HackEd CTF Platform**](https://github.com/0xAldoLim/HackED-CTF-Platform) | University cybersecurity learning platform with training modules, challenges, teams and a scoreboard. I built the CTF module. | ASP.NET · C# · SQL Server |
 | [**osint-blob**](https://github.com/0xAldoLim/osint-blob) | CLI that decodes mystery strings and identifies plausible website IDs and URL patterns for OSINT challenges. | Python |
+| [**jstack**](https://github.com/0xAldoLim/jstack) | Skill pack for Claude Code and Codex, adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack): playbooks for debugging, building, auditing and shipping code, plus optional CTF skills. | TypeScript · Python · Agent Skills |
+| [**orchaex**](https://github.com/0xAldoLim/orchaex) | Orchestrator and executor workflow for coding agents: one session plans and verifies, fresh subagents do the work, and results are checked against real evidence. | Python · JavaScript · Agent Skills |
+| [**ctf-challenges**](https://github.com/0xAldoLim/ctf-challenges) | Archive of published CTF challenges, credited to their original authors, for practice and tool evaluation. | C · Python · Docker |
 
 ### Other builds
 
@@ -64,6 +67,10 @@ Full archive: [CTF results](https://aldo-portfolio-psi.vercel.app/ctf) and [writ
 | [**pion**](https://github.com/0xAldoLim/pion) | Browser chess trainer with Stockfish analysis, bots, lessons, opening practice, puzzles and offline play. | TypeScript · React · PWA |
 | [**ponke**](https://github.com/0xAldoLim/ponke) | Self-hosted Telegram assistant for reminders, Google Calendar, receipt-based expense tracking and budgeting. | FastAPI · PostgreSQL · Gemini |
 | [**HomeLimiter**](https://github.com/0xAldoLim/HomeLimiter) | Home network bandwidth manager and parental controls with device discovery and access schedules. | Python · Linux networking |
+| [**Folio**](https://github.com/0xAldoLim/Folio) | Privacy-focused Chrome extension with a distraction-free Reader Mode, reading themes, custom typography and per-site preferences. | TypeScript · Chrome Extension |
+| [**ParcelHub**](https://github.com/0xAldoLim/ParcelHub) | Self-hosted parcel tracker for Indonesian couriers, with offline access, bulk import and backups. | TypeScript · Docker |
+| [**GeckoGenetics**](https://github.com/0xAldoLim/geckogenetics) | Leopard gecko breeding calculator: offspring probabilities, hidden carrier traits, saved pairings and a searchable morph library. | TypeScript · React |
+| [**Mandiri News**](https://github.com/0xAldoLim/MandiriMobileAppDev) | Android news reader built as the final project of the Bank Mandiri x Rakamin internship. | Kotlin · MVVM · Retrofit |
 
 More in the [project archive](https://aldo-portfolio-psi.vercel.app/projects).
 
